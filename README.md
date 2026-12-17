@@ -39,7 +39,7 @@ Currently transitioning into Software Quality Assurance, with a focus on Manual 
 
 ## 🚀 Learning Goals
 
-- Git and GitHub
+- - Git and GitHub version control workflows
 - QA Automation with Python
 - Pytest
 - Selenium WebDriver
